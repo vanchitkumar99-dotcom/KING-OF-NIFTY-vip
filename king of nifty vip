@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KING OF NIFTY ( DR. VIKASH LADDHA ) | Telegram Channel</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter & Roboto for authentic Telegram Web typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Roboto', 'Inter', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="min-h-screen w-full bg-[#111214] text-white font-sans antialiased flex items-center justify-center p-4 sm:p-6 relative overflow-x-hidden selection:bg-[#2481cc] selection:text-white">
+
+    <!-- Repeating Telegram-Style Dark Doodle Line-Art Background -->
+    <div class="fixed inset-0 pointer-events-none z-0 opacity-[0.075]" aria-hidden="true">
+        <svg class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+                <pattern id="telegramDoodles" width="280" height="280" patternUnits="userSpaceOnUse">
+                    <!-- Paper Plane (Telegram Icon) -->
+                    <g transform="translate(24, 24) rotate(-14)" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M26 2L2 12.5l8.5 3.2L22 6.5l-9 10.5v7l4.5-4.5 5.5 3.5L26 2z"/>
+                    </g>
+
+                    <!-- Cute Line-Art Cat Face -->
+                    <g transform="translate(95, 22)" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M6 12L4 3l7 5c3-1 7-1 10 0l7-5-2 9c2 3 2 8-1 11-3 3-15 3-18 0-3-3-3-8-1-11z"/>
+                        <circle cx="12" cy="15" r="1" fill="#ffffff"/>
+                        <circle cx="20" cy="15" r="1" fill="#ffffff"/>
+                        <path d="M15 18l1 1 1-1M1 16h5M2 19h4M26 16h5M26 19h4"/>
+                    </g>
+
+                    <!-- Crown -->
+                    <g transform="translate(178, 25) rotate(10)" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M3 19h22l2-12-7 5-4-8-4 8-7-5 2 12z"/>
+                        <line x1="4" y1="22" x2="24" y2="22"/>
+                    </g>
+
+                    <!-- Paw Print -->
+                    <g transform="translate(238, 30) rotate(-18)" fill="none" stroke="#ffffff" stroke-width="1.6">
+                        <ellipse cx="12" cy="16" rx="5" ry="4"/>
+                        <circle cx="6" cy="9" r="2"/>
+                        <circle cx="12" cy="7" r="2"/>
+                        <circle cx="18" cy="9" r="2"/>
+                    </g>
+
+                    <!-- Dog House -->
+                    <g transform="translate(28, 102)" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M3 14L16 4l13 10M6 12v14h20V12"/>
+                        <path d="M12 26v-7a4 4 0 0 1 8 0v7"/>
+                    </g>
+
+                    <!-- Bone -->
+                    <g transform="translate(105, 110) rotate(-25)" fill="none" stroke="#ffffff" stroke-width="1.6">
+                        <path d="M6 7a3 3 0 1 1 2-5 3 3 0 1 1 2 5h10a3 3 0 1 1 2-5 3 3 0 1 1 2 5 3 3 0 1 1-2 5 3 3 0 1 1-2-5H10a3 3 0 1 1-2 5 3 3 0 1 1-2-5z"/>
+                    </g>
+
+                    <!-- Chat Bubble with Heart -->
+                    <g transform="translate(175, 100)" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M15 3C7.8 3 2 7.8 2 13.8c0 3.2 1.7 6 4.4 8L5 27l5.8-2.6c1.3.3 2.7.5 4.2.5 7.2 0 13-4.8 13-10.8S22.2 3 15 3z"/>
+                        <path d="M15 18.5s-5-3.2-5-6.4a2.8 2.8 0 0 1 5-1.7 2.8 2.8 0 0 1 5 1.7c0 3.2-5 6.4-5 6.4z"/>
+                    </g>
+
+                    <!-- Fish Skeleton -->
+                    <g transform="translate(230, 112) rotate(12)" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M4 10l7-5v10l-7-5zM11 10h16M15 6v8M19 5v10M23 6v8M27 10l5-4v8l-5-4z"/>
+                    </g>
+
+                    <!-- Playful Dog Outline -->
+                    <g transform="translate(32, 185)" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M8 10c0-4 4-6 8-6s8 2 8 6v8c0 5-4 8-8 8s-8-3-8-8v-8z"/>
+                        <path d="M8 9L4 15l4 2M24 9l4 6-4 2"/>
+                        <circle cx="13" cy="12" r="1" fill="#ffffff"/>
+                        <circle cx="19" cy="12" r="1" fill="#ffffff"/>
+                        <ellipse cx="16" cy="16" rx="2" ry="1.4" fill="#ffffff"/>
+                    </g>
+
+                    <!-- Sparkle Stars -->
+                    <g transform="translate(115, 190)" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-linejoin="round">
+                        <path d="M10 1l2.4 6.6L19 10l-6.6 2.4L10 19l-2.4-6.6L1 10l6.6-2.4L10 1z"/>
+                        <circle cx="24" cy="5" r="1.2"/>
+                        <circle cx="22" cy="18" r="1.5"/>
+                    </g>
+
+                    <!-- Cloud with Balloons -->
+                    <g transform="translate(178, 182)" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M7 22h16a5 5 0 0 0 .5-9.9A6.5 6.5 0 0 0 11 10.5 4.5 4.5 0 0 0 7 22z"/>
+                        <circle cx="13" cy="4" r="3"/>
+                        <circle cx="20" cy="5" r="2.5"/>
+                    </g>
+
+                    <!-- Music Note / Heart -->
+                    <g transform="translate(240, 192) rotate(-10)" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+                    </g>
+                </pattern>
+            </defs>
+            <rect width="100%" height="100%" fill="url(#telegramDoodles)"/>
+        </svg>
+    </div>
+
+    <!-- Centered Telegram Channel Preview Card -->
+    <main class="relative z-10 w-full max-w-[420px] bg-[#212124] rounded-[20px] px-7 py-9 sm:px-8 sm:py-10 text-center shadow-[0_18px_48px_rgba(0,0,0,0.65)] border border-white/[0.04]">
+
+        <!-- 1. Circular Channel Logo Emblem (112px) -->
+        <a href="https://t.me/+fuIkxyq1A-AzZWU1"
+           target="_blank"
+           rel="noopener noreferrer"
+           aria-label="Open KING OF NIFTY ( DR. VIKASH LADDHA ) on Telegram"
+           class="group block w-[112px] h-[112px] mx-auto mb-5 rounded-full overflow-hidden shadow-[0_6px_20px_rgba(0,0,0,0.45)] transition-transform duration-200 hover:scale-[1.03] active:scale-[0.98]">
+            
+            <!-- Detailed Bull vs Bear Market Chart Emblem SVG -->
+            <svg viewBox="0 0 220 220" class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                    <!-- Metallic Silver-White Radial Gradient matching screenshot avatar -->
+                    <radialGradient id="coinBg" cx="42%" cy="35%" r="68%">
+                        <stop offset="0%" stop-color="#ffffff"/>
+                        <stop offset="55%" stop-color="#e5e7eb"/>
+                        <stop offset="88%" stop-color="#bdbec2"/>
+                        <stop offset="100%" stop-color="#9ca3af"/>
+                    </radialGradient>
+                    <linearGradient id="greenGrad" x1="0%" y1="100%" x2="0%" y2="0%">
+                        <stop offset="0%" stop-color="#0d5c2b"/>
+                        <stop offset="100%" stop-color="#22c55e"/>
+                    </linearGradient>
+                    <linearGradient id="redGrad" x1="0%" y1="100%" x2="0%" y2="0%">
+                        <stop offset="0%" stop-color="#7f1d1d"/>
+                        <stop offset="100%" stop-color="#ef4444"/>
+                    </linearGradient>
+                </defs>
+
+                <!-- Circular Silver-White Base -->
+                <circle cx="110" cy="110" r="110" fill="url(#coinBg)"/>
+
+                <!-- Left Rising Green Chart Bars -->
+                <g fill="url(#greenGrad)" opacity="0.9">
+                    <rect x="28" y="96" width="6.5" height="22" rx="1"/>
+                    <rect x="37" y="90" width="6.5" height="28" rx="1"/>
+                    <rect x="46" y="83" width="6.5" height="35" rx="1"/>
+                    <rect x="55" y="75" width="6.5" height="43" rx="1"/>
+                    <rect x="64" y="66" width="6.5" height="52" rx="1"/>
+                    <rect x="73" y="57" width="6.5" height="61" rx="1"/>
+                    <rect x="82" y="48" width="6.5" height="70" rx="1"/>
+                    <rect x="91" y="40" width="6.5" height="78" rx="1"/>
+                </g>
+
+                <!-- Right Rising/Falling Red Chart Bars -->
+                <g fill="url(#redGrad)" opacity="0.9">
+                    <rect x="122" y="40" width="6.5" height="78" rx="1"/>
+                    <rect x="131" y="48" width="6.5" height="70" rx="1"/>
+                    <rect x="140" y="57" width="6.5" height="61" rx="1"/>
+                    <rect x="149" y="66" width="6.5" height="52" rx="1"/>
+                    <rect x="158" y="75" width="6.5" height="43" rx="1"/>
+                    <rect x="167" y="83" width="6.5" height="35" rx="1"/>
+                    <rect x="176" y="90" width="6.5" height="28" rx="1"/>
+                    <rect x="185" y="96" width="6.5" height="22" rx="1"/>
+                </g>
+
+                <!-- Subtle White Glow Behind Silhouettes for Crisp Contrast -->
+                <ellipse cx="64" cy="104" rx="34" ry="18" fill="#ffffff" opacity="0.72"/>
+                <ellipse cx="156" cy="104" rx="34" ry="18" fill="#ffffff" opacity="0.72"/>
+
+                <!-- Left Charging Green Bull Silhouette -->
+                <g fill="#0e6b32">
+                    <!-- Bull Body & Muscular Shoulder -->
+                    <path d="M32 108 C31 99, 38 92, 49 91 C56 90, 64 87, 72 88 C80 89, 86 93, 91 98 L95 103 L89 107 L85 104 L83 115 L77 115 L78 106 L62 106 L60 115 L54 115 L55 107 L44 107 L41 115 L35 115 L38 106 C34 106, 32 107, 32 108 Z"/>
+                    <!-- Bull Horns -->
+                    <path d="M87 95 C93 91, 98 87, 99 83 C96 86, 92 88, 86 90 Z"/>
+                    <path d="M90 98 C96 96, 100 93, 102 89 C98 91, 94 93, 89 94 Z"/>
+                    <!-- Bull Tail -->
+                    <path d="M33 97 C26 92, 24 86, 27 81" fill="none" stroke="#0e6b32" stroke-width="2.2" stroke-linecap="round"/>
+                </g>
+
+                <!-- Right Charging Red Bear Silhouette -->
+                <g fill="#b91c1c">
+                    <!-- Bear Muscular Back & Head -->
+                    <path d="M188 109 C189 99, 182 91, 170 89 C161 87, 152 86, 143 89 C136 91, 130 95, 125 99 L121 103 L126 107 L132 105 L134 115 L141 115 L140 107 L157 107 L159 115 L166 115 L165 107 L176 107 L179 115 L186 115 L184 108 Z"/>
+                    <!-- Bear Ears -->
+                    <circle cx="136" cy="91" r="2.6"/>
+                    <circle cx="143" cy="89" r="2.6"/>
+                </g>
+
+                <!-- Center Spark / Clash Accent -->
+                <polygon points="110,96 113,103 119,104 113,107 110,114 107,107 101,104 107,103" fill="#d97706" opacity="0.85"/>
+
+                <!-- Small Registered Trademark Symbol ® -->
+                <text x="193" y="114" font-family="Inter, sans-serif" font-weight="700" font-size="9.5" fill="#1f2937">®</text>
+
+                <!-- Horizontal Divider Line Above Title -->
+                <line x1="22" y1="119" x2="198" y2="119" stroke="#111827" stroke-width="1.3"/>
+
+                <!-- Bold Emblem Title: KING OF NIFTY -->
+                <text x="110" y="138" text-anchor="middle" font-family="Roboto, Inter, sans-serif" font-weight="900" font-size="18.5" letter-spacing="0.4" fill="#09090b">
+                    KING <tspan font-size="12.5" font-weight="800" dy="-1.5">OF</tspan><tspan dy="1.5"> NIFTY</tspan>
+                </text>
+
+                <!-- Decorative Lines & Subtext: DR. VIKAS LADDHA -->
+                <line x1="34" y1="149" x2="67" y2="149" stroke="#1f2937" stroke-width="1.2"/>
+                <text x="110" y="152" text-anchor="middle" font-family="Roboto, Inter, sans-serif" font-weight="700" font-size="8.2" letter-spacing="0.6" fill="#111827">
+                    DR. VIKAS LADDHA
+                </text>
+                <line x1="153" y1="149" x2="186" y2="149" stroke="#1f2937" stroke-width="1.2"/>
+            </svg>
+        </a>
+
+        <!-- 2. Channel Heading -->
+        <h1 class="text-[22px] sm:text-[24px] font-bold uppercase text-white leading-[1.28] tracking-[-0.01em] mb-1.5">
+            KING OF NIFTY ( DR.<br>
+            VIKASH LADDHA )
+        </h1>
+
+        <!-- 3. Subscriber Count -->
+        <p class="text-[14px] sm:text-[14.5px] font-normal text-[#8e9297] mb-5">
+            28 857 subscribers
+        </p>
+
+        <!-- 4. Bio / Description Lines -->
+        <div class="space-y-4 text-[14.5px] sm:text-[15px] text-[#f3f4f6] leading-[1.52] font-normal mb-7 px-1">
+            <p>
+                <span class="mr-1" role="img" aria-label="Chart increasing">📈</span>Welcome to Our Stock Market Learning Community!
+            </p>
+            <p>
+                <span class="mr-1" role="img" aria-label="Rocket">🚀</span>Explore stock market concepts, trading strategies &amp; market insights....
+            </p>
+        </div>
+
+        <!-- 5. Primary Telegram CTA Pill Button -->
+        <div class="flex flex-col items-center">
+            <a href="https://t.me/+fuIkxyq1A-AzZWU1"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="inline-flex items-center justify-center min-w-[168px] px-7 py-3 rounded-full bg-[#2481cc] hover:bg-[#1f74b8] active:scale-[0.97] text-white font-bold text-[13.5px] tracking-[0.04em] uppercase shadow-[0_4px_14px_rgba(36,129,204,0.35)] transition-all duration-200">
+                JOIN CHANNEL
+            </a>
+        </div>
+
+    </main>
+
+</body>
+</html>
